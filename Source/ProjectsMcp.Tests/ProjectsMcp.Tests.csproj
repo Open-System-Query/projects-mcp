@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>projects-mcp-tests</AssemblyName>
+    <RootNamespace>ProjectsMcp.Tests</RootNamespace>
+    <PublishAot>false</PublishAot>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProjectsMcp\ProjectsMcp.csproj" />
+  </ItemGroup>
+</Project>

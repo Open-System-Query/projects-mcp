@@ -1,0 +1,9 @@
+artifacts/
+bin/
+obj/
+.vs/
+*.user
+*.log
+*.tmp
+*.bak
+*.lock
